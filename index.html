@@ -1220,7 +1220,7 @@ const GraveEngine = (() => {
       summary.textContent = `Wave ${s.wave} · ${s.kills} defeated`;
       extra.append(action('Resume', () => togglePause(), 'action primary'), action('Restart run', restart));
     } else {
-      title.textContent = s.mode === 'win' ? 'The tyrant falls' : 'Overrun';
+      title.textContent = s.mode === 'win' ? 'The tyrant falls' : 'Try again';
       summary.textContent = `${E.difficulties[s.difficulty].name} · Wave ${s.wave} · ${s.kills} defeated · best chain ${s.best} · ${s.grazes} grazes · ${s.reflected} shots returned.`;
       extra.append(action('Start a new run', restart, 'action primary'));
     }
