@@ -10,7 +10,7 @@ duplicate weapons into higher ranks, and turn the horde's own bullets against it
 with Reversal. Play directly in your browser on desktop or mobile. No download
 needed.
 
-**Play Gravebreak:** link coming soon.
+**[Play Gravebreak](https://gravebreak.chubbybunny.site/)**
 
 ## How to play
 
@@ -48,17 +48,6 @@ lanes before the volleys cross.
 | Witch Lance | Pierces up to three targets in a line. |
 | Frost Nail | Pierces two enemies and slows them. |
 | Crypt Mortar | Lobs a shell that bursts on impact. |
-
-## Run locally
-
-Open `index.html` in a modern browser. No install, build step, or server is
-required. For a local server, run this from the repository folder:
-
-```sh
-python3 -m http.server 8000
-```
-
-Then visit <http://localhost:8000>.
 
 ## Licensing
 

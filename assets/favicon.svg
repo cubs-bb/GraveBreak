@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Gravebreak knight helmet</title>
+<rect width="64" height="64" rx="12" fill="#101612"/>
+<path d="M32 6 51 17v25L32 58 13 42V17Z" fill="#334435" stroke="#e2f392" stroke-width="3"/>
+<path d="M32 13 44 21v19L32 50 20 40V21Z" fill="#f0e8d2"/>
+<path d="M32 13v37l12-10V21Z" fill="#b9bfaa"/>
+<path d="M20 27h24v7H20Z" fill="#101612"/>
+<path d="M24 29h6v3h-6Zm10 0h6v3h-6Z" fill="#e2f392"/>
+<path d="M29 37v7m6-7v7" stroke="#101612" stroke-width="3"/>
+</svg>
